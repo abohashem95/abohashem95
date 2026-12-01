@@ -1,37 +1,41 @@
-<h1 align='center'> Hi there 👋, I'm Mohammed Abouhashem  👩‍💻 </h1>
-<p align='center'>
-  I live in Cairo, Egypt 
-</p>
-<p align='center'>
-  <a href="#"><img src="https://visitor-badge.glitch.me/badge?page_id=abohashem95.abohashem95??style=for-the-badge&logo=appveyor"></a>
-</p>
+# Hi, I'm Mohamed Abouhashem
 
-<p align='center'>
-  <a href="https://twitter.com/Abohashem95M"><img src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/abohashem95/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:m.abohashem95@gmail.com?subject=Olá%20Stefany"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.kaggle.com/abohashem"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-</p>
+**Database Administrator** based in Riyadh, Saudi Arabia, with 4+ years of hands-on production experience in FinTech and enterprise environments.
 
+I keep databases fast, highly available and recoverable. At my previous company I supported 100+ production database servers with over 50 TB of storage, and today I run SQL Server, PostgreSQL, MySQL and MongoDB in production.
 
-<!--
-<p align='center'>
-<img src="https://github-readme-stats.vercel.app/api?username=abohashem95">
-</p>
+### What I work on
 
+- **High availability:** Oracle RAC & Data Guard, SQL Server Always On, PostgreSQL Patroni, MySQL Galera + ProxySQL, MongoDB replica sets & sharding
+- **Performance tuning:** execution plans, wait statistics, slow query logs, indexing
+- **Backup & recovery:** RMAN, Flashback, Data Pump, native SQL Server / PostgreSQL / MySQL / MongoDB backups
+- **Monitoring:** DBADash, Percona PMM, Oracle Enterprise Manager, Grafana
+- **Automation:** PowerShell and Bash scripts for health checks, maintenance and reporting
 
+### Tech stack
 
-<p align='center'>
-<img src="https://activity-graph.herokuapp.com/graph?username=abohashem95&theme=minimal">
-</p>
---->
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
+### Projects
 
-- 👀 I’m interested in Data 🧐
-- 🌱 I’m currently learning ML & Deep Learning 
-- 💞️ I’m looking to collaborate on learning together 😊
+Practical DBA tools and labs, built from scratch with test data:
 
-<!---
-abohashem95/abohashem95 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+| Project | What it does |
+|---|---|
+| _coming soon_ | SQL Server health check (PowerShell + T-SQL) with an HTML report |
+| _coming soon_ | PostgreSQL HA lab with Patroni, etcd and HAProxy |
+| _coming soon_ | pgBackRest backup and point-in-time recovery lab |
+
+### Get in touch
+
+- LinkedIn: [linkedin.com/in/abohashem95](https://linkedin.com/in/abohashem95)
+- Open to freelance DBA work: health checks, performance tuning, HA setup and on-call support.
