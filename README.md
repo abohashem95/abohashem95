@@ -2,7 +2,7 @@
 
 **Database Administrator** based in Riyadh, Saudi Arabia, with 4+ years of hands-on production experience in FinTech and enterprise environments.
 
-I keep databases fast, highly available and recoverable. At my previous company I supported 100+ production database servers with over 50 TB of storage, and today I run SQL Server, PostgreSQL, MySQL and MongoDB in production.
+I keep databases fast, highly available and recoverable. At my previous company I supported 100+ production database servers with over 50 TB of storage, and today I run SQL Server, PostgreSQL, MySQL and MongoDB in production, including central monitoring and alerting for about 30 SQL Server instances.
 
 ### What I work on
 
@@ -27,13 +27,11 @@ I keep databases fast, highly available and recoverable. At my previous company 
 
 ### Projects
 
-Practical DBA tools and labs, built from scratch with test data:
-
-| Project | What it does |
+| Project | What it is |
 |---|---|
-| _coming soon_ | SQL Server health check (PowerShell + T-SQL) with an HTML report |
+| [**dba-toolkit**](https://github.com/abohashem95/dba-toolkit) | Production-tested DBA scripts for Oracle, SQL Server, PostgreSQL, MySQL and MongoDB, organized by technology and task. New scripts added regularly. |
+| **SQL Server monitoring with DBADash** (case study in [dba-toolkit](https://github.com/abohashem95/dba-toolkit)) | Central monitoring and email alerting for ~30 SQL Server instances (2014 - 2022): backups, failed jobs, long-running queries, blocking, disk space, Always On and CPU. |
 | _coming soon_ | PostgreSQL HA lab with Patroni, etcd and HAProxy |
-| _coming soon_ | pgBackRest backup and point-in-time recovery lab |
 
 ### Get in touch
 
